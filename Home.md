@@ -34,7 +34,7 @@ ax = plot_hex_shots(jh_shots.LOC_X, jh_shots.LOC_Y)
 ```
 
 
-![png](output_8_0.png)
+![png](https://user-images.githubusercontent.com/34514167/72778569-518e8400-3be7-11ea-855a-a07ed3db0f65.png)
 
 
 ### Plots density of Field Goal Makes per Location
@@ -45,7 +45,7 @@ ax = plot_hex_shots(made.LOC_X, made.LOC_Y)
 ```
 
 
-![png](output_10_0.png)
+![png](https://user-images.githubusercontent.com/34514167/72778596-63702700-3be7-11ea-921f-413097fdde5b.png)
 
 
 ### Plots density of Field Goal Misses per Location
@@ -56,8 +56,7 @@ ax = plot_hex_shots(missed.LOC_X, missed.LOC_Y)
 ```
 
 
-![png](output_12_0.png)
-
+![png](https://user-images.githubusercontent.com/34514167/72778606-6b2fcb80-3be7-11ea-94c8-b1d271314cd6.png)
 
 ### Scatter Plot for All Shot Attempts (Made : Green, Missed: Red)
 
@@ -67,7 +66,8 @@ ax = plot_scatter_shots(made.LOC_X, made.LOC_Y, missed.LOC_X, missed.LOC_Y)
 ```
 
 
-![png](output_14_0.png)
+![png](https://user-images.githubusercontent.com/34514167/72778607-6b2fcb80-3be7-11ea-8815-793ab00d24c6.png)
+
 
 
 ### Plotting Field Goal Percentage vs. Range Curve
@@ -78,5 +78,5 @@ ax = plot_fgp_range_curve(jh_shots.SHOT_DISTANCE, jh_shots.SHOT_MADE_FLAG)
 ```
 
 
-![png](output_16_0.png)
+![png](https://user-images.githubusercontent.com/34514167/72778608-6bc86200-3be7-11ea-9489-6e3f7d228df8.png)
 
